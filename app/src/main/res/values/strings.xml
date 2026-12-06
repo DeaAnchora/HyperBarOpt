@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">小白条优化</string>
+    <string name="tile_label">小白条模式</string>
+    <string name="detector_label">小白条优化 · 底部栏检测</string>
+    <string name="xposed_description">HyperOS 小白条智能优化：适配差且有底栏的应用隐藏小白条，无底栏应用隐藏白条背景，已适配应用保持原样</string>
+    <string-array name="xposed_scope"><item>android</item><item>com.android.systemui</item><item>io.hyperbar.opt</item></string-array>
+    <color name="icon_bg">#28498B</color>
+    <style name="Theme.HyperBarOpt" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+        <item name="android:windowLightNavigationBar">?attr/isLightTheme</item>
+    </style>
+</resources>
