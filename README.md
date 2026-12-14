@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **项目迁移通知**：本项目已整合迁移至一体化模块 **[MAGA（DeaAnchora/MAGA）](https://github.com/DeaAnchora/MAGA)**，后续功能更新与问题修复均在新仓库持续维护，本仓库不再单独发版。
+>
+> - **MAGA 最新版下载**：[MAGA Releases](https://github.com/DeaAnchora/MAGA/releases/latest)（`v1.1.0` 完整保留小白条优化全部功能，并整合桌面分页模糊、平板桌面增强与通知优先级修复）。
+> - **配置平滑迁移**：安装 MAGA 前请先导出本模块配置备份，并在 LSPosed 中停用或卸载本模块；安装 MAGA 后可在「工具」页直接导入旧版 `HyperBarOpt` 备份文件。
+
 # 小白条优化 · HyperBarOpt
 
 面向小米 **HyperOS 4（Android 17 / API 37）** 全面屏手势导航的 LSPosed 模块（最低兼容 Android 12 / API 31，旧版本使用兼容 Hook）。
